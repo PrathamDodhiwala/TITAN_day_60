@@ -1,4 +1,15 @@
 # TITAN — Day 60 / 60
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+![Screenshot 1](media/screenshot-1.png)
+![Screenshot 2](media/screenshot-2.png)
+![Screenshot 3](media/screenshot-3.png)
+![Screenshot 4](media/screenshot-4.png)
+![Screenshot 5](media/screenshot-5.png)
+![Screenshot 6](media/screenshot-6.png)
+
 Integrated Financial Intelligence & Enterprise Decision Operating System
 
 ## Start on Windows
