@@ -1,0 +1,337 @@
+scenario_id,asset_class,initial_haircut,terminal_price,sold_nominal
+S00,Equities,0,1,0
+S00,Fixed income,0,1,0
+S00,Derivatives,0,1,0
+S00,FX,0,1,0
+S00,Alternatives,0,1,0
+S00,Sovereign bonds,0,1,0
+S00,Corporate credit,0,1,0
+S00,Listed infrastructure,0,1,0
+S01,Equities,0.039,0.961,0
+S01,Fixed income,0.0195,0.9805,0
+S01,Derivatives,0.036,0.964,0
+S01,FX,0.018,0.982,0
+S01,Alternatives,0.0315,0.9685,0
+S01,Sovereign bonds,0.024,0.976,0
+S01,Corporate credit,0.027,0.973,0
+S01,Listed infrastructure,0.033,0.967,0
+S02,Equities,0.078,0.922,0
+S02,Fixed income,0.039,0.961,0
+S02,Derivatives,0.072,0.928,0
+S02,FX,0.036,0.964,0
+S02,Alternatives,0.063,0.937,0
+S02,Sovereign bonds,0.048,0.952,0
+S02,Corporate credit,0.054,0.946,0
+S02,Listed infrastructure,0.066,0.934,0
+S03,Equities,0.156,0.844,0
+S03,Fixed income,0.078,0.922,0
+S03,Derivatives,0.144,0.856,0
+S03,FX,0.072,0.928,0
+S03,Alternatives,0.126,0.874,0
+S03,Sovereign bonds,0.096,0.904,0
+S03,Corporate credit,0.108,0.892,0
+S03,Listed infrastructure,0.132,0.868,0
+S04,Equities,0.234,0.750971420555,12.0437755687
+S04,Fixed income,0.117,0.868595857624,7.99509391609
+S04,Derivatives,0.216,0.772447548051,1.71235950981
+S04,FX,0.108,0.877084296997,1.96974886227
+S04,Alternatives,0.189,0.79976832621,3.33592500071
+S04,Sovereign bonds,0.144,0.849070758748,5.31133639457
+S04,Corporate credit,0.162,0.826910368967,7.84720518091
+S04,Listed infrastructure,0.198,0.786304490942,4.9543834123
+S05,Equities,0.026,0.974,0
+S05,Fixed income,0.053,0.947,0
+S05,Derivatives,0.034,0.966,0
+S05,FX,0.012,0.988,0
+S05,Alternatives,0.021,0.979,0
+S05,Sovereign bonds,0.076,0.924,0
+S05,Corporate credit,0.048,0.952,0
+S05,Listed infrastructure,0.022,0.978,0
+S06,Equities,0.052,0.948,0
+S06,Fixed income,0.106,0.894,0
+S06,Derivatives,0.068,0.932,0
+S06,FX,0.024,0.976,0
+S06,Alternatives,0.042,0.958,0
+S06,Sovereign bonds,0.152,0.848,0
+S06,Corporate credit,0.096,0.904,0
+S06,Listed infrastructure,0.044,0.956,0
+S07,Equities,0.078,0.922,0
+S07,Fixed income,0.159,0.841,0
+S07,Derivatives,0.102,0.898,0
+S07,FX,0.036,0.964,0
+S07,Alternatives,0.063,0.937,0
+S07,Sovereign bonds,0.228,0.772,0
+S07,Corporate credit,0.144,0.856,0
+S07,Listed infrastructure,0.066,0.934,0
+S08,Equities,0.13,0.87,0
+S08,Fixed income,0.265,0.735,0
+S08,Derivatives,0.17,0.83,0
+S08,FX,0.06,0.94,0
+S08,Alternatives,0.105,0.895,0
+S08,Sovereign bonds,0.38,0.62,0
+S08,Corporate credit,0.24,0.76,0
+S08,Listed infrastructure,0.11,0.89,0
+S09,Equities,0.0325,0.9675,0
+S09,Fixed income,0.01625,0.98375,0
+S09,Derivatives,0.03,0.97,0
+S09,FX,0.015,0.985,0
+S09,Alternatives,0.02625,0.97375,0
+S09,Sovereign bonds,0.02,0.98,0
+S09,Corporate credit,0.0225,0.9775,0
+S09,Listed infrastructure,0.0275,0.9725,0
+S10,Equities,0.065,0.935,0
+S10,Fixed income,0.0325,0.9675,0
+S10,Derivatives,0.06,0.94,0
+S10,FX,0.03,0.97,0
+S10,Alternatives,0.0525,0.9475,0
+S10,Sovereign bonds,0.04,0.96,0
+S10,Corporate credit,0.045,0.955,0
+S10,Listed infrastructure,0.055,0.945,0
+S11,Equities,0.0975,0.9025,0
+S11,Fixed income,0.04875,0.95125,0
+S11,Derivatives,0.09,0.91,0
+S11,FX,0.045,0.955,0
+S11,Alternatives,0.07875,0.92125,0
+S11,Sovereign bonds,0.06,0.94,0
+S11,Corporate credit,0.0675,0.9325,0
+S11,Listed infrastructure,0.0825,0.9175,0
+S12,Equities,0,1,0
+S12,Fixed income,0,1,0
+S12,Derivatives,0,1,0
+S12,FX,0,1,0
+S12,Alternatives,0,1,0
+S12,Sovereign bonds,0,1,0
+S12,Corporate credit,0,1,0
+S12,Listed infrastructure,0,1,0
+S13,Equities,0,1,0
+S13,Fixed income,0,1,0
+S13,Derivatives,0,1,0
+S13,FX,0,1,0
+S13,Alternatives,0,1,0
+S13,Sovereign bonds,0,1,0
+S13,Corporate credit,0,1,0
+S13,Listed infrastructure,0,1,0
+S14,Equities,0,1,0
+S14,Fixed income,0,1,0
+S14,Derivatives,0,1,0
+S14,FX,0,1,0
+S14,Alternatives,0,1,0
+S14,Sovereign bonds,0,1,0
+S14,Corporate credit,0,1,0
+S14,Listed infrastructure,0,1,0
+S15,Equities,0,1,0
+S15,Fixed income,0,1,0
+S15,Derivatives,0,1,0
+S15,FX,0,1,0
+S15,Alternatives,0,1,0
+S15,Sovereign bonds,0,1,0
+S15,Corporate credit,0,1,0
+S15,Listed infrastructure,0,1,0
+S16,Equities,0,1,0
+S16,Fixed income,0,1,0
+S16,Derivatives,0,1,0
+S16,FX,0,1,0
+S16,Alternatives,0,1,0
+S16,Sovereign bonds,0,1,0
+S16,Corporate credit,0,1,0
+S16,Listed infrastructure,0,1,0
+S17,Equities,0,0.95167935615,30.1037721607
+S17,Fixed income,0,0.963423534316,18.1133290103
+S17,Derivatives,0,0.963389338296,4.30228112902
+S17,FX,0,0.960743158833,4.67797665204
+S17,Alternatives,0,0.958619951002,10.1088859048
+S17,Sovereign bonds,0,0.974402316373,16.9452309276
+S17,Corporate credit,0,0.968884161089,18.620007702
+S17,Listed infrastructure,0,0.952091219758,12.3065425484
+S18,Equities,0,0.882890207258,75.70718249
+S18,Fixed income,0,0.911169847393,45.2204043565
+S18,Derivatives,0,0.909797225904,10.90443547
+S18,FX,0,0.899988539138,12.3085174863
+S18,Alternatives,0,0.891989981406,27.3410702249
+S18,Sovereign bonds,0,0.92707582069,49.4809834726
+S18,Corporate credit,0,0.917463309385,50.742373609
+S18,Listed infrastructure,0,0.882226152937,31.4107740667
+S19,Equities,0,0.848110489929,100.135590732
+S19,Fixed income,0,0.879115407327,62.6293575862
+S19,Derivatives,0,0.879146222285,14.8575362232
+S19,FX,0,0.854688381603,18.3411161092
+S19,Alternatives,0,0.848810871692,39.2099989459
+S19,Sovereign bonds,0,0.880226324986,83.3677088958
+S19,Corporate credit,0,0.869961670625,82.0583090046
+S19,Listed infrastructure,0,0.841399970217,43.2878840801
+S20,Equities,0.195,0.805,0
+S20,Fixed income,0.0975,0.9025,0
+S20,Derivatives,0.18,0.82,0
+S20,FX,0.09,0.91,0
+S20,Alternatives,0.1575,0.8425,0
+S20,Sovereign bonds,0.12,0.88,0
+S20,Corporate credit,0.135,0.865,0
+S20,Listed infrastructure,0.165,0.835,0
+S21,Equities,0.39,0.61,0
+S21,Fixed income,0.195,0.805,0
+S21,Derivatives,0.36,0.64,0
+S21,FX,0.18,0.82,0
+S21,Alternatives,0.315,0.685,0
+S21,Sovereign bonds,0.24,0.76,0
+S21,Corporate credit,0.27,0.73,0
+S21,Listed infrastructure,0.33,0.67,0
+S22,Equities,0.585,0.415,0
+S22,Fixed income,0.2925,0.7075,0
+S22,Derivatives,0.54,0.46,0
+S22,FX,0.27,0.73,0
+S22,Alternatives,0.4725,0.5275,0
+S22,Sovereign bonds,0.36,0.64,0
+S22,Corporate credit,0.405,0.595,0
+S22,Listed infrastructure,0.495,0.505,0
+S23,Equities,0.78,0.22,0
+S23,Fixed income,0.39,0.61,0
+S23,Derivatives,0.72,0.28,0
+S23,FX,0.36,0.64,0
+S23,Alternatives,0.63,0.37,0
+S23,Sovereign bonds,0.48,0.52,0
+S23,Corporate credit,0.54,0.46,0
+S23,Listed infrastructure,0.66,0.34,0
+S24,Equities,0,1,0
+S24,Fixed income,0,1,0
+S24,Derivatives,0,1,0
+S24,FX,0,1,0
+S24,Alternatives,0,1,0
+S24,Sovereign bonds,0,1,0
+S24,Corporate credit,0,1,0
+S24,Listed infrastructure,0,1,0
+S25,Equities,0,1,0
+S25,Fixed income,0,1,0
+S25,Derivatives,0,1,0
+S25,FX,0,1,0
+S25,Alternatives,0,1,0
+S25,Sovereign bonds,0,1,0
+S25,Corporate credit,0,1,0
+S25,Listed infrastructure,0,1,0
+S26,Equities,0,1,0
+S26,Fixed income,0,1,0
+S26,Derivatives,0,1,0
+S26,FX,0,1,0
+S26,Alternatives,0,1,0
+S26,Sovereign bonds,0,1,0
+S26,Corporate credit,0,1,0
+S26,Listed infrastructure,0,1,0
+S27,Equities,0.0325,0.9675,0
+S27,Fixed income,0.01625,0.98375,0
+S27,Derivatives,0.03,0.97,0
+S27,FX,0.015,0.985,0
+S27,Alternatives,0.02625,0.97375,0
+S27,Sovereign bonds,0.12,0.88,0
+S27,Corporate credit,0.0225,0.9775,0
+S27,Listed infrastructure,0.0275,0.9725,0
+S28,Equities,0.08125,0.91875,0
+S28,Fixed income,0.040625,0.959375,0
+S28,Derivatives,0.075,0.925,0
+S28,FX,0.0375,0.9625,0
+S28,Alternatives,0.065625,0.934375,0
+S28,Sovereign bonds,0.3,0.7,0
+S28,Corporate credit,0.05625,0.94375,0
+S28,Listed infrastructure,0.06875,0.93125,0
+S29,Equities,0.1625,0.8375,0
+S29,Fixed income,0.08125,0.91875,0
+S29,Derivatives,0.15,0.85,0
+S29,FX,0.075,0.925,0
+S29,Alternatives,0.13125,0.86875,0
+S29,Sovereign bonds,0.6,0.4,0
+S29,Corporate credit,0.1125,0.8875,0
+S29,Listed infrastructure,0.1375,0.8625,0
+S30,Equities,0,1,0
+S30,Fixed income,0,1,0
+S30,Derivatives,0,1,0
+S30,FX,0,1,0
+S30,Alternatives,0,1,0
+S30,Sovereign bonds,0,1,0
+S30,Corporate credit,0,1,0
+S30,Listed infrastructure,0,1,0
+S31,Equities,0,1,0
+S31,Fixed income,0,1,0
+S31,Derivatives,0,1,0
+S31,FX,0,1,0
+S31,Alternatives,0,1,0
+S31,Sovereign bonds,0,1,0
+S31,Corporate credit,0,1,0
+S31,Listed infrastructure,0,1,0
+S32,Equities,0,1,0
+S32,Fixed income,0,1,0
+S32,Derivatives,0,1,0
+S32,FX,0,1,0
+S32,Alternatives,0,1,0
+S32,Sovereign bonds,0,1,0
+S32,Corporate credit,0,1,0
+S32,Listed infrastructure,0,1,0
+S33,Equities,0,0.995732715104,2.5993085555
+S33,Fixed income,0,0.99546954311,2.20728254264
+S33,Derivatives,0,0.998001800641,0.230722728122
+S33,FX,0,0.995662359971,0.507776377696
+S33,Alternatives,0,0.998938165002,0.254129777063
+S33,Sovereign bonds,0,0.998372328775,1.06450698686
+S33,Corporate credit,0,0.996960946261,1.79288110402
+S33,Listed infrastructure,0,0.994659816465,1.34221539592
+S34,Equities,0,0.995657075003,2.64548321854
+S34,Fixed income,0,0.995453602971,2.21506645426
+S34,Derivatives,0,0.997900043626,0.242484492493
+S34,FX,0,0.99564711414,0.509564996212
+S34,Alternatives,0,0.998807664489,0.285381202112
+S34,Sovereign bonds,0,0.99835404767,1.07647279453
+S34,Corporate credit,0,0.996925536777,1.81380302303
+S34,Listed infrastructure,0,0.994638032076,1.34770548504
+S35,Equities,0,0.995732715104,2.5993085555
+S35,Fixed income,0,0.99546954311,2.20728254264
+S35,Derivatives,0,0.998001800641,0.230722728122
+S35,FX,0,0.995662359971,0.507776377696
+S35,Alternatives,0,0.998938165002,0.254129777063
+S35,Sovereign bonds,0,0.998372328775,1.06450698686
+S35,Corporate credit,0,0.996960946261,1.79288110402
+S35,Listed infrastructure,0,0.994659816465,1.34221539592
+S36,Equities,0,0.995732715104,2.5993085555
+S36,Fixed income,0,0.99546954311,2.20728254264
+S36,Derivatives,0,0.998001800641,0.230722728122
+S36,FX,0,0.995662359971,0.507776377696
+S36,Alternatives,0,0.998938165002,0.254129777063
+S36,Sovereign bonds,0,0.998372328775,1.06450698686
+S36,Corporate credit,0,0.996960946261,1.79288110402
+S36,Listed infrastructure,0,0.994659816465,1.34221539592
+S37,Equities,0,0.995732715104,2.5993085555
+S37,Fixed income,0,0.99546954311,2.20728254264
+S37,Derivatives,0,0.998001800641,0.230722728122
+S37,FX,0,0.995662359971,0.507776377696
+S37,Alternatives,0,0.998938165002,0.254129777063
+S37,Sovereign bonds,0,0.998372328775,1.06450698686
+S37,Corporate credit,0,0.996960946261,1.79288110402
+S37,Listed infrastructure,0,0.994659816465,1.34221539592
+S38,Equities,0,0.995732715104,2.5993085555
+S38,Fixed income,0,0.99546954311,2.20728254264
+S38,Derivatives,0,0.998001800641,0.230722728122
+S38,FX,0,0.995662359971,0.507776377696
+S38,Alternatives,0,0.998938165002,0.254129777063
+S38,Sovereign bonds,0,0.998372328775,1.06450698686
+S38,Corporate credit,0,0.996960946261,1.79288110402
+S38,Listed infrastructure,0,0.994659816465,1.34221539592
+S39,Equities,0.26,0.733408187216,5.43866859069
+S39,Fixed income,0.21,0.783345597388,4.11194992799
+S39,Derivatives,0.26,0.736120949835,0.606249991015
+S39,FX,0.12,0.872902631577,0.945904513175
+S39,Alternatives,0.21,0.786827237127,0.96261345332
+S39,Sovereign bonds,0.38,0.617996194457,2.11541113051
+S39,Corporate credit,0.24,0.75540115183,3.57523948976
+S39,Listed infrastructure,0.22,0.772220685206,2.51261153368
+S40,Equities,0.585,0.351691217105,100.610056282
+S40,Fixed income,0.4725,0.462063746557,64.3826945027
+S40,Derivatives,0.585,0.364350287494,15.0142670788
+S40,FX,0.27,0.619550724289,19.1624702103
+S40,Alternatives,0.4725,0.446072921241,40.1064249227
+S40,Sovereign bonds,0.88,0.104757738471,88.7687308592
+S40,Corporate credit,0.54,0.396029530519,88.2030362203
+S40,Listed infrastructure,0.495,0.423709632604,43.9952507017
+S41,Equities,0.845,0.13022217014,105.872700872
+S41,Fixed income,0.7025,0.255801621827,73.4077199141
+S41,Derivatives,0.85,0.130285282471,16.2538150579
+S41,FX,0.39,0.502817087075,22.571246212
+S41,Alternatives,0.6825,0.266144651972,42.2045824279
+S41,Sovereign bonds,0.9,0.1,106.885785527
+S41,Corporate credit,0.795,0.171255318495,105.943307697
+S41,Listed infrastructure,0.715,0.234269556729,49.1356923628

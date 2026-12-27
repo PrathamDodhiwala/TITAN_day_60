@@ -1,0 +1,43 @@
+scenario_id,name,revenue_shock,credit_loss,market_haircut,runoff,rate_shift,fx_depreciation,operational_loss,insurance_loss,sovereign_haircut,override_index,override_credit
+S00,Base,0,0,0,0,0,0,0,0,0,-1,0
+S01,Recession 5%,-0.05,0.03,0.03,0.05,0,0,0,0,0,-1,0
+S02,Recession 10%,-0.1,0.06,0.06,0.1,0,0,0,0,0,-1,0
+S03,Recession 20%,-0.2,0.12,0.12,0.2,0,0,0,0,0,-1,0
+S04,Recession 30%,-0.3,0.18,0.18,0.3,0,0,0,0,0,-1,0
+S05,Rate rise 1%,0,0,0.02,0,0.01,0,0,0,0,-1,0
+S06,Rate rise 2%,0,0,0.04,0,0.02,0,0,0,0,-1,0
+S07,Rate rise 3%,0,0,0.06,0,0.03,0,0,0,0,-1,0
+S08,Rate rise 5%,0,0,0.1,0,0.05,0,0,0,0,-1,0
+S09,FX depreciation 10%,0,0,0.025,0,0,0.1,0,0,0,-1,0
+S10,FX depreciation 20%,0,0,0.05,0,0,0.2,0,0,0,-1,0
+S11,FX depreciation 30%,0,0,0.075,0,0,0.3,0,0,0,-1,0
+S12,Credit deterioration 5%,-0.015,0.05,0,0,0,0,0,0,0,-1,0
+S13,Credit deterioration 10%,-0.03,0.1,0,0,0,0,0,0,0,-1,0
+S14,Credit deterioration 20%,-0.06,0.2,0,0,0,0,0,0,0,-1,0
+S15,Credit deterioration 35%,-0.105,0.35,0,0,0,0,0,0,0,-1,0
+S16,Funding runoff 20%,0,0,0,0.2,0,0,0,0,0,-1,0
+S17,Funding runoff 40%,0,0,0,0.4,0,0,0,0,0,-1,0
+S18,Funding runoff 60%,0,0,0,0.6,0,0,0,0,0,-1,0
+S19,Funding runoff 90%,0,0,0,0.9,0,0,0,0,0,-1,0
+S20,Market crash 15%,-0.015,0,0.15,0,0,0,0,0,0,-1,0
+S21,Market crash 30%,-0.03,0,0.3,0,0,0,0,0,0,-1,0
+S22,Market crash 45%,-0.045,0,0.45,0,0,0,0,0,0,-1,0
+S23,Market crash 60%,-0.06,0,0.6,0,0,0,0,0,0,-1,0
+S24,Insurance claims shock 5%,0,0,0,0,0,0,0,0.05,0,-1,0
+S25,Insurance claims shock 15%,0,0,0,0,0,0,0,0.15,0,-1,0
+S26,Insurance claims shock 30%,0,0,0,0,0,0,0,0.3,0,-1,0
+S27,Sovereign debt shock 10%,0,0,0.025,0,0,0,0,0,0.1,-1,0
+S28,Sovereign debt shock 25%,0,0,0.0625,0,0,0,0,0,0.25,-1,0
+S29,Sovereign debt shock 50%,0,0,0.125,0,0,0,0,0,0.5,-1,0
+S30,Operational loss 3%,0,0,0,0,0,0,0.03,0,0,-1,0
+S31,Operational loss 8%,0,0,0,0,0,0,0.08,0,0,-1,0
+S32,Operational loss 15%,0,0,0,0,0,0,0.15,0,0,-1,0
+S33,Counterparty failure TTN02,0,0,0,0.25,0,0,0,0,0,1,0.95
+S34,Counterparty failure TTN03,0,0,0,0.25,0,0,0,0,0,2,0.95
+S35,Counterparty failure TTN04,0,0,0,0.25,0,0,0,0,0,3,0.95
+S36,Counterparty failure TTN06,0,0,0,0.25,0,0,0,0,0,5,0.95
+S37,Counterparty failure TTN09,0,0,0,0.25,0,0,0,0,0,8,0.95
+S38,Counterparty failure TTN10,0,0,0,0.25,0,0,0,0,0,9,0.95
+S39,Combined moderate,-0.12,0.12,0.2,0.25,0.02,0.1,0.02,0.1,0.1,-1,0
+S40,Combined severe,-0.3,0.3,0.45,0.65,0.045,0.3,0.06,0.25,0.25,-1,0
+S41,Systemic extreme,-0.45,0.5,0.65,0.9,0.07,0.45,0.1,0.35,0.25,-1,0

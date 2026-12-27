@@ -1,0 +1,10 @@
+row_id,revenue_shock,credit_loss,market_haircut,runoff,rate_shift,fx_depreciation,operational_loss,insurance_loss,sovereign_haircut
+revenue_shock,1,0.525,0.49,0.455,0.224,0.35,0.245,0.245,0.385
+credit_loss,0.525,1,0.525,0.4875,0.24,0.375,0.2625,0.2625,0.4125
+market_haircut,0.49,0.525,1,0.455,0.224,0.35,0.245,0.245,0.385
+runoff,0.455,0.4875,0.455,1,0.208,0.325,0.2275,0.2275,0.3575
+rate_shift,0.224,0.24,0.224,0.208,1,0.16,0.112,0.112,0.176
+fx_depreciation,0.35,0.375,0.35,0.325,0.16,1,0.175,0.175,0.275
+operational_loss,0.245,0.2625,0.245,0.2275,0.112,0.175,1,0.1225,0.1925
+insurance_loss,0.245,0.2625,0.245,0.2275,0.112,0.175,0.1225,1,0.1925
+sovereign_haircut,0.385,0.4125,0.385,0.3575,0.176,0.275,0.1925,0.1925,1

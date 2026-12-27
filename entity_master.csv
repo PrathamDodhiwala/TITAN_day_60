@@ -1,0 +1,17 @@
+entity_id,name,sector,owner,ownership,financial_entity,insurance_entity,base_growth,opex_ratio,tax_rate,debt_rate,cost_equity,terminal_growth,pd,lgd,risk_weight,capital_floor,fx_exposure_share
+TTN01,Titan Holdings,Holding,EXTERNAL,0,0,0,0.04,0.72,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN02,Aster Bank,Bank,TTN01,1,1,0,0.055,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN03,Boreal Bank,Bank,TTN01,1,1,0,0.061,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN04,Cobalt General Insurance,Insurance,TTN01,1,1,1,0.052,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN05,Delta Life,Insurance,TTN01,1,1,1,0.047,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN06,Esker Credit,Lending,TTN01,1,1,0,0.074,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN07,Fable Finance,Lending,TTN01,1,1,0,0.068,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN08,Granite Asset Management,Asset management,TTN01,1,1,0,0.08,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN09,Harbor Investments,Asset management,TTN01,1,1,0,0.07,0.48,0.25,0.045,0.115,0.025,0.022,0.42,0.55,0.12,0.06
+TTN10,Ion Renewables,Infrastructure,TTN01,1,0,0,0.055,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN11,Juniper Transit,Infrastructure,TTN01,1,0,0,0.06,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN12,Keystone Logistics,Corporate,TTN01,1,0,0,0.065,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN13,Lumen Data,Corporate,TTN01,1,0,0,0.085,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN14,Meridian Consumer,Corporate,TTN01,1,0,0,0.055,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN15,Nova Manufacturing,Corporate,TTN01,1,0,0,0.06,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12
+TTN16,Orion Services,Corporate,TTN01,1,0,0,0.07,0.69,0.25,0.062,0.125,0.025,0.035,0.5,0.8,0.16,0.12

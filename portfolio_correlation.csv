@@ -1,0 +1,9 @@
+row_id,Equities,Fixed income,Derivatives,FX,Alternatives,Sovereign bonds,Corporate credit,Listed infrastructure
+Equities,1,0.204,0.4216,0.1632,0.374,0.17,0.2856,0.4216
+Fixed income,0.204,1,0.186,0.072,0.165,0.075,0.126,0.186
+Derivatives,0.4216,0.186,1,0.1488,0.341,0.155,0.2604,0.3844
+FX,0.1632,0.072,0.1488,1,0.132,0.06,0.1008,0.1488
+Alternatives,0.374,0.165,0.341,0.132,1,0.1375,0.231,0.341
+Sovereign bonds,0.17,0.075,0.155,0.06,0.1375,1,0.105,0.155
+Corporate credit,0.2856,0.126,0.2604,0.1008,0.231,0.105,1,0.2604
+Listed infrastructure,0.4216,0.186,0.3844,0.1488,0.341,0.155,0.2604,1

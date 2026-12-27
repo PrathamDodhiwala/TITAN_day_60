@@ -1,0 +1,4 @@
+objective,capital_transfer,liquidity_transfer,debt_repayment,expansion,investment,infrastructure,risk_reduction,unallocated_reserve,cash_use,feasible,external_shortfall,liquidity_gap,capital_shortfall,strategic_npv_proxy,risk_utility,blended_score
+strategic_npv_proxy,0,0,0,25,25,25,0,25,75,1,10.0622132365,183.809134221,63.6246302192,9.5,-15,-5.5
+risk_utility,50,25,0,0,0,0,0,25,75,1,0,138.211814477,33.2128038238,0,40.6595329802,40.6595329802
+blended_score,50,25,0,0,0,0,0,25,75,1,0,138.211814477,33.2128038238,0,40.6595329802,40.6595329802
